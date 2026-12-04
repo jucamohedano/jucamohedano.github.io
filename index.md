@@ -4,24 +4,11 @@ layout: default
 
 <section class="bio">
     <img class="profile-photo" src="{{ "/assets/images/profile_pic.png" | relative_url }}" alt="{{ site.title }}" width="460" height="460">
-    <h1 class="home-greeting">Hi! I'm Juan</h1>
     <p>
-        I'm a recent MSc AI graduate working on RLMs. My latest projects from
-        uni are on multimodal models, neuro-symbolic models and alignment
-        between a language model and the human brain. My current interests are:
-    </p>
-    <ul class="interests">
-        <li>post-training and evaluation of LLMs</li>
-        <li>test-time adaptation</li>
-        <li>coding agents</li>
-    </ul>
-    <p>
-        At the moment I am working on a side project,
-        <a href="https://github.com/jucamohedano/rlm/tree/feat/kernel-rlm-cuda">post-training a model to learn the RLM environment to generate CUDA kernels</a>.
+        Hi! I'm Juan and I'm a curious person that spends most of his time learning about AI models, their capabilities and how they advance scientific research. I'm very stubborn to understand something from the basics and I adapt quickly from my mistakes.
     </p>
     <p>
-        I would be very happy to discuss any of these topics if you are
-        interested. Feel free to reach out to me via email.
+        Previously, I worked for Neura Robotics GmBH. During my MSc I worked in COVAP (received a scholarship) and also worked with Piazza Copernico to develop a benchmark suite for anomaly detection algorithms. Recently, I've been learning about post-training, evaluation, harnesses and multi-agent systems (RLMs). I'm very interested in pushing on this direction now.
     </p>
 </section>
 
@@ -97,8 +84,8 @@ layout: default
         <p class="hl-desc">Won the HappyRobot track at the first edition of HackSpain.</p>
     </div>
     <div class="achievement-entry">
-        <h3 class="hl-title"><a href="https://eps.leeds.ac.uk/computing-undergraduate/news/article/5647/party-time-lasr-team-wins-gold-in-robocup-home-education-challenge">RoboCup</a> and SciRoc</h3>
-        <p class="hl-desc">I co-led the university robotics team with <a href="https://www.linkedin.com/in/jared-w-swift/">Jared</a> and competed in both challenges.</p>
+        <h3 class="hl-title"><a href="https://eps.leeds.ac.uk/computing-undergraduate/news/article/5647/party-time-lasr-team-wins-gold-in-robocup-home-education-challenge">RoboCup</a>, SciRoc and <a href="https://www.linkedin.com/company/fruitpunchai/">FruitPunch AI</a></h3>
+        <p class="hl-desc">I co-led the university robotics team with <a href="https://www.linkedin.com/in/jared-w-swift/">Jared</a> and competed in both challenges. I also took part in FruitPunch AI.</p>
     </div>
     <!-- Temporarily hidden: I also took part in the NASA International Space Apps Challenge. -->
 </section>
