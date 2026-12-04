@@ -310,18 +310,23 @@ section {
 }
 
 .bio {
-    display: flow-root;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(34%, 320px);
+    align-items: center;
+    gap: 2rem;
     margin-bottom: 3rem;
     font-size: 1.1875rem;
     line-height: 1.5;
 }
 
 .profile-card {
-    float: right;
-    width: 34%;
-    max-width: 320px;
-    margin: 0 0 1rem 2rem;
+    min-width: 0;
+    margin: 0;
     text-align: center;
+}
+
+.bio-copy > :last-child {
+    margin-bottom: 0;
 }
 
 .profile-photo {
@@ -454,12 +459,11 @@ html:not([data-theme]) .theme-toggle {
 }
 
 .home-list li {
-    margin: 0;
-    padding: 0.2rem 0;
+    margin-bottom: 1.5rem;
 }
 
 .home-list li:last-child {
-    padding-bottom: 0;
+    margin-bottom: 0;
 }
 
 .hl-top {
@@ -509,7 +513,7 @@ html:not([data-theme]) .theme-toggle {
     margin-bottom: 1.5rem;
 }
 
-.achievement-entry .hl-title a {
+.home-disclosure .hl-title a {
     color: var(--link-color);
 }
 
@@ -517,7 +521,7 @@ html:not([data-theme]) .theme-toggle {
 .hl-desc a,
 .post-excerpt a,
 .post-content a,
-.achievement-entry .hl-title a {
+.home-disclosure .hl-title a {
     color: var(--link-color);
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -637,15 +641,14 @@ footer p {
     }
 
     .profile-card {
-        float: none;
         width: 60%;
         max-width: 240px;
-        margin: 0 auto 1.5rem;
     }
 
     .bio {
         display: flex;
-        flex-direction: column;
+        flex-direction: column-reverse;
+        gap: 1.5rem;
     }
 
 }
