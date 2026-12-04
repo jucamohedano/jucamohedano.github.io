@@ -25,7 +25,9 @@
 
     <header class="site-header">
         <div class="container">
+            {% unless page.url == "/" %}
             <a class="site-title" href="{{ "/" | relative_url }}">{{ site.title }}</a>
+            {% endunless %}
             <nav class="site-nav" aria-label="Main navigation">
                 <a class="nav-link{% if page.url == "/" %} active{% endif %}" href="{{ "/" | relative_url }}">home</a>
                 <span class="nav-separator" aria-hidden="true">/</span>
