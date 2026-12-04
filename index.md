@@ -4,24 +4,11 @@ layout: default
 
 <section class="bio">
     <img class="profile-photo" src="{{ "/assets/images/profile_pic.png" | relative_url }}" alt="{{ site.title }}" width="460" height="460">
-    <h1 class="home-greeting">Hi! I'm Juan</h1>
     <p>
-        I'm a recent MSc AI graduate working on RLMs. My latest projects from
-        uni are on multimodal models, neuro-symbolic models and alignment
-        between a language model and the human brain. My current interests are:
-    </p>
-    <ul class="interests">
-        <li>post-training and evaluation of LLMs</li>
-        <li>test-time adaptation</li>
-        <li>coding agents</li>
-    </ul>
-    <p>
-        At the moment I am working on a side project,
-        <a href="https://github.com/jucamohedano/kernel-rlm">post-training a model to learn the RLM environment to generate CUDA kernels</a>, supported by a CloudRift compute grant.
+        Hi! I'm Juan and I'm a curious person that spends most of his time learning about AI models, their capabilities and how they advance scientific research. I'm very stubborn to understand something from the basics and I adapt quickly from my mistakes.
     </p>
     <p>
-        I would be very happy to discuss any of these topics if you are
-        interested. Feel free to reach out to me via email.
+        Previously, I worked for Neura Robotics GmBH. During my MSc I worked in COVAP (received a scholarship) and also worked with Piazza Copernico to develop a benchmark suite for anomaly detection algorithms. Recently, I've been learning about post-training, evaluation, harnesses and multi-agent systems (RLMs). I'm very interested in pushing on this direction now.
     </p>
 </section>
 
