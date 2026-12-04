@@ -12,8 +12,8 @@ layout: default
     </p>
 </section>
 
-<section id="projects">
-    <h2 class="section-title">research and thesis</h2>
+<details id="projects" class="home-disclosure">
+    <summary class="section-title">research and thesis</summary>
     <ul class="home-list">
         <li>
             <a href="/blog/2026/07/22/what-multimodal-models-know/">What Multimodal Models Know but Don't Say</a>
@@ -25,10 +25,10 @@ layout: default
             <a href="/blog/2026/02/19/expert-neurons-brain-alignment/">Do a Language Model's Expert Neurons Think Like a Human Brain?</a>
         </li>
     </ul>
-</section>
+</details>
 
-<section id="engineering">
-    <h2 class="section-title">engineering work</h2>
+<details id="engineering" class="home-disclosure">
+    <summary class="section-title">engineering work</summary>
     <ul class="home-list">
         <li>
             <a href="/blog/2025/07/31/covap-ai-internship/">AI Workflows for Business Automation</a>
@@ -44,9 +44,9 @@ layout: default
         </li>
     </ul>
     <p class="all-projects"><a href="{{ "/projects/" | relative_url }}">all project write-ups &rarr;</a></p>
-</section>
+</details>
 
-<details id="achievements">
+<details id="achievements" class="home-disclosure">
     <summary class="section-title">achievements and competitions</summary>
     <div class="achievement-entry">
         <div class="hl-top">

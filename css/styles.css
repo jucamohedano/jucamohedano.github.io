@@ -263,16 +263,16 @@ section {
     line-height: 1.25;
 }
 
-#achievements {
+.home-disclosure {
     margin-bottom: 2.5rem;
 }
 
-#achievements summary {
+.home-disclosure > summary {
     cursor: pointer;
     margin-bottom: 0;
 }
 
-#achievements[open] summary {
+.home-disclosure[open] > summary {
     margin-bottom: 1.25rem;
 }
 
@@ -288,9 +288,9 @@ section {
 
 /* Bio Section */
 .home-name {
-    font-family: "Source Serif 4", Georgia, serif;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
     font-size: clamp(2.5rem, 5vw, 4rem);
-    font-weight: 400;
+    font-weight: 600;
     line-height: 1.1;
     margin: 0;
 }
