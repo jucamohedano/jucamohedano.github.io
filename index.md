@@ -8,7 +8,7 @@ layout: default
         Hi! I'm Juan and I'm a curious person that spends most of his time learning about AI models, their capabilities and how they advance scientific research. I'm very stubborn to understand something from the basics and I adapt quickly from my mistakes.
     </p>
     <p>
-        Previously, I worked for Neura Robotics GmBH. During my MSc I worked in COVAP (received a scholarship) and also worked with Piazza Copernico to develop a benchmark suite for anomaly detection algorithms. Recently, I've been learning about post-training, evaluation, harnesses and multi-agent systems (RLMs). I'm very interested in pushing on this direction now.
+        Previously, I worked for Neura Robotics. During my MSc I worked in COVAP (received a scholarship) and also worked with Piazza Copernico to develop a benchmark suite for anomaly detection algorithms. Recently, I've been learning about post-training, evaluation, harnesses and multi-agent systems (RLMs). I'm very interested in pushing on this direction now.
     </p>
 </section>
 
