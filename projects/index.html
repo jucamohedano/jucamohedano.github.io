@@ -10,11 +10,16 @@ title: Projects
 <ul class="post-list">
   {% for post in site.posts %}
     <li class="post-item">
-      <h2 class="post-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</p>
-      <div class="post-excerpt">
-        {{ post.excerpt }}
-      </div>
+      <details>
+        <summary class="post-title">{{ post.title | escape }}</summary>
+        <div class="post-details">
+          <p class="post-meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+          <div class="post-excerpt">
+            {{ post.excerpt }}
+          </div>
+          <a class="post-read-more" href="{{ post.url | relative_url }}" aria-label="Read full write-up: {{ post.title | escape }}">Read full write-up</a>
+        </div>
+      </details>
     </li>
   {% endfor %}
 </ul>
