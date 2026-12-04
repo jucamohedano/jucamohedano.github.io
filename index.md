@@ -2,8 +2,6 @@
 layout: default
 ---
 
-<h1 class="home-name">{{ site.title | escape }}</h1>
-
 <section class="bio">
     <img class="profile-photo" src="{{ "/assets/images/profile_pic.png" | relative_url }}" alt="{{ site.title }}" width="460" height="460">
     <p>
@@ -48,8 +46,8 @@ layout: default
     <p class="all-projects"><a href="{{ "/projects/" | relative_url }}">all project write-ups &rarr;</a></p>
 </section>
 
-<section id="achievements">
-    <h2 class="section-title">achievement and competitions</h2>
+<details id="achievements">
+    <summary class="section-title">achievements and competitions</summary>
     <div class="achievement-entry">
         <div class="hl-top">
             <h3 class="hl-title">HackSpain 2026 <span class="forthcoming">(blog to come)</span></h3>
@@ -62,16 +60,12 @@ layout: default
         <p class="hl-desc">I co-led the university robotics team with <a href="https://www.linkedin.com/in/jared-w-swift/">Jared</a> and competed in both challenges.</p>
     </div>
     <!-- Temporarily hidden: I also took part in the NASA International Space Apps Challenge. -->
-</section>
+</details>
 
 <section id="contact">
-    <nav class="social-links" aria-label="Contact and profiles">
-        <a href="mailto:{{ site.email }}">email</a>
-        <span class="nav-separator" aria-hidden="true">/</span>
+    <nav class="social-links" aria-label="Social profiles">
         <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">github</a>
-        <span class="nav-separator" aria-hidden="true">/</span>
         <a href="https://huggingface.co/jucamohedano" target="_blank" rel="noopener">hugging face</a>
-        <span class="nav-separator" aria-hidden="true">/</span>
         <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">linkedin</a>
     </nav>
 </section>

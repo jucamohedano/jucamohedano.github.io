@@ -204,7 +204,6 @@ pre code {
     gap: 0.75rem 1.5rem;
     padding-top: 1rem;
     padding-bottom: 1.25rem;
-    border-bottom: 1px solid var(--border-color);
 }
 
 .site-title {
@@ -221,11 +220,10 @@ pre code {
 
 .site-nav {
     display: flex;
-    margin-left: auto;
     flex-wrap: wrap;
     align-items: baseline;
     gap: 0 1rem;
-    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Source Serif 4", Georgia, serif;
     font-size: 0.9375rem;
     font-weight: 400;
 }
@@ -241,11 +239,8 @@ pre code {
     text-underline-offset: 0.35em;
 }
 
-.nav-separator {
-    color: var(--accent);
-}
-
-a:focus-visible {
+a:focus-visible,
+summary:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 4px;
 }
@@ -268,6 +263,19 @@ section {
     line-height: 1.25;
 }
 
+#achievements {
+    margin-bottom: 2.5rem;
+}
+
+#achievements summary {
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+#achievements[open] summary {
+    margin-bottom: 1.25rem;
+}
+
 .page-title {
     margin: 0 0 0.5rem;
     font-size: 2.5rem;
@@ -281,10 +289,14 @@ section {
 /* Bio Section */
 .home-name {
     font-family: "Source Serif 4", Georgia, serif;
-    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-size: clamp(2.5rem, 5vw, 4rem);
     font-weight: 400;
     line-height: 1.1;
-    margin: 0 0 1.5rem;
+    margin: 0;
+}
+
+.site-header:has(.home-name) + .container main {
+    padding-top: 1.25rem;
 }
 
 .bio {
@@ -506,7 +518,7 @@ footer p {
     flex-wrap: wrap;
     align-items: baseline;
     gap: 1rem;
-    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Source Serif 4", Georgia, serif;
     font-size: 0.875rem;
     line-height: 1.6;
 }
