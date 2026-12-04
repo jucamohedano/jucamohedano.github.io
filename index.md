@@ -5,7 +5,9 @@ layout: default
 <section class="bio">
     <figure class="profile-card">
         <img class="profile-photo" src="{{ "/assets/images/profile_pic.png" | relative_url }}" alt="{{ site.title | escape }}" width="460" height="460">
-        <figcaption class="profile-email"><a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></figcaption>
+        <figcaption class="profile-email">
+            <a href="mailto:{{ site.email | escape }}">{{ site.email | replace: "@", "[at]" | replace: ".", "[dot]" | escape }}</a>
+        </figcaption>
     </figure>
     <p>
         Hi! I'm Juan and I'm a curious person that spends most of his time learning about AI models, their capabilities and how they advance scientific research. I'm very stubborn to understand something from the basics and I adapt quickly from my mistakes.

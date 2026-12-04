@@ -1,16 +1,16 @@
-/* Blue notebook: readable prose with monospaced navigation and dates. */
+/* Site palette */
 :root {
     /* Light Theme (Default) */
     --background-color: #ffffff;
     --text-color: #202631;
     --heading-color: #171d28;
     --text-muted: #66707d;
-    --link-color: #2354b8;
+    --link-color: #b83216;
     --border-color: #e2e6ed;
     --code-bg: #f3f5f8;
-    --accent: #2354b8;
-    --callout-bg: #eef4fc;
-    --callout-border: #d3e3f8;
+    --accent: #b83216;
+    --callout-bg: #fff3ec;
+    --callout-border: #f0cabb;
     --code-accent: #b3255e;
     --code-comment: #59636e;
     --code-keyword: #cf222e;
@@ -32,12 +32,12 @@
     --text-color: #e2e7ef;
     --heading-color: #f4f7fc;
     --text-muted: #a8b2c1;
-    --link-color: #8eb7ff;
+    --link-color: #ff916f;
     --border-color: #3b4350;
     --code-bg: #282f3a;
-    --accent: #8eb7ff;
-    --callout-bg: #14212f;
-    --callout-border: #24405e;
+    --accent: #ff916f;
+    --callout-bg: #34241f;
+    --callout-border: #6a4639;
     --code-accent: #f27da2;
     --code-comment: #9ba3ad;
     --code-keyword: #ff7b72;
@@ -60,12 +60,12 @@
         --text-color: #e2e7ef;
         --heading-color: #f4f7fc;
         --text-muted: #a8b2c1;
-        --link-color: #8eb7ff;
+        --link-color: #ff916f;
         --border-color: #3b4350;
         --code-bg: #282f3a;
-        --accent: #8eb7ff;
-        --callout-bg: #14212f;
-        --callout-border: #24405e;
+        --accent: #ff916f;
+        --callout-bg: #34241f;
+        --callout-border: #6a4639;
         --code-accent: #f27da2;
         --code-comment: #9ba3ad;
         --code-keyword: #ff7b72;
@@ -91,6 +91,9 @@
 
 /* Typography & Base Styles */
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     font-family: "Source Serif 4", Georgia, serif;
     line-height: 1.5rem;
     color: var(--text-color);
@@ -106,6 +109,11 @@ body {
     max-width: 1060.8px;
     margin: 0 auto;
     padding: 0 20px;
+}
+
+.site-content {
+    flex: 1;
+    width: 100%;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -223,9 +231,11 @@ pre code {
     flex-wrap: wrap;
     align-items: baseline;
     gap: 0 1rem;
-    font-family: "Source Serif 4", Georgia, serif;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
     font-size: 0.9375rem;
     font-weight: 400;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
 }
 
 .site-nav .nav-link {
@@ -324,9 +334,20 @@ section {
 }
 
 .profile-email {
-    margin-top: 0.6rem;
+    margin-top: 0.75rem;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
     font-size: 0.9375rem;
+    font-weight: 700;
     overflow-wrap: anywhere;
+}
+
+.bio .profile-email a {
+    color: var(--heading-color);
+    text-decoration: none;
+}
+
+.bio .profile-email a:hover {
+    text-decoration: underline;
 }
 
 /* Theme Toggle */
