@@ -5,10 +5,10 @@ layout: default
 <section class="bio">
     <div class="bio-copy">
         <p>
-            Hi! I'm Juan and I'm a curious person that spends most of his time learning about AI models, their capabilities and how they advance scientific research. I'm very stubborn to understand something from the basics and I adapt quickly from my mistakes.
+            Hi! I'm Juan. I'm a curious person always ready to learn. I've recently completed my MSc in AI Systems at University of Trento (Italy). During my MSc I've worked on various research problems, from test-time adaptation in multimodal models to reasoning shortcuts in neurosymbolic models. Lately, I've become very interested in RL, continual learning and RLMs :)
         </p>
         <p>
-            Previously, I worked for Neura Robotics. During my MSc I worked in COVAP (received a scholarship) and also worked with Piazza Copernico to develop a benchmark suite for anomaly detection algorithms. Recently, I've been learning about post-training, evaluation, harnesses and multi-agent systems (RLMs). I'm very interested in pushing on this direction now.
+            After my BSc, I interned at Neura Robotics, where I worked on robotic manipulation. During my MSc, I interned at COVAP and received a scholarship. I also worked with Piazza Copernico to develop a benchmark suite for evaluating anomaly detection algorithms.
         </p>
     </div>
     <figure class="profile-card">
