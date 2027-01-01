@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What Multimodal Models Know but Don't Say"
+title: "What Multimodal Models Know but Don't Say (MSc Thesis)"
 date: 2026-07-22
 excerpt_separator: <!--more-->
 categories: [machine-learning, research, projects, thesis]

@@ -24,7 +24,7 @@ layout: default
     <ul class="home-list">
         <li>
             <div class="hl-top">
-                <h3 class="hl-title"><a href="/blog/2026/07/22/what-multimodal-models-know/">What Multimodal Models Know but Don't Say</a></h3>
+                <h3 class="hl-title"><a href="/blog/2026/07/22/what-multimodal-models-know/">What Multimodal Models Know but Don't Say (MSc Thesis)</a></h3>
                 <time class="hl-meta" datetime="2026-07-22">2026</time>
             </div>
             <p class="hl-desc">A sampling-based evaluation framework that separates what an MLLM knows from what it reliably says.</p>
